@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cravings Bakers</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- AOS Animation -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- Swiper Slider -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css"/>
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+    body{background:linear-gradient(135deg,#2a003f,#ff0080);color:white;overflow-x:hidden;}
+
+    nav{display:flex;justify-content:space-between;padding:20px;position:fixed;width:100%;z-index:100;background:rgba(0,0,0,0.4);backdrop-filter:blur(10px);}
+    nav a{color:white;margin:0 10px;text-decoration:none;}
+
+    section{padding:100px 20px;text-align:center;}
+
+    .hero{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;}
+    .hero h1{font-size:60px;}
+
+    .menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;}
+    .card{
+      background:rgba(255,255,255,0.1);
+      backdrop-filter:blur(15px);
+      padding:20px;
+      border-radius:20px;
+      transition:0.4s;
+      transform-style:preserve-3d;
+    }
+
+    .card:hover{
+      transform:rotateY(10deg) rotateX(10deg) scale(1.05);
+    }
+
+    img{width:100%;border-radius:15px;}
+
+    .swiper{width:100%;padding:40px 0;}
+    .swiper-slide{width:250px;}
+
+    form input, form textarea{
+      width:100%;padding:12px;margin:10px 0;border-radius:10px;border:none;
+    }
+
+    button{
+      background:#ff0080;color:white;padding:12px 25px;border:none;border-radius:10px;cursor:pointer;
+    }
+
+    footer{text-align:center;padding:20px;background:rgba(0,0,0,0.3);}    
+  </style>
+</head>
+<body>
+
+<nav>
+  <h2>CRAVINGS</h2>
+  <div>
+    <a href="#menu">Menu</a>
+    <a href="#special">Special</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#branches">Branches</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <h1 data-aos="zoom-in">You Crave We Create</h1>
+  <p data-aos="fade-up">Premium Cakes & Desserts</p>
+</section>
+
+<!-- MENU -->
+<section id="menu">
+  <h2 data-aos="fade-up">Our Menu</h2>
+  <div class="menu">
+    <div class="card" data-aos="flip-left">
+      <img src="https://source.unsplash.com/300x200/?cake"/>
+      <h3>KitKat Cake</h3>
+      <p>Rs 2100</p>
+    </div>
+    <div class="card" data-aos="flip-left">
+      <img src="https://source.unsplash.com/300x200/?chocolate-cake"/>
+      <h3>Ferrero Cake</h3>
+      <p>Rs 2400</p>
+    </div>
+  </div>
+</section>
+
+<!-- SPECIAL SLIDER -->
+<section id="special">
+  <h2 data-aos="fade-up">Special Cakes</h2>
+
+  <div class="swiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide card"><img src="https://source.unsplash.com/200x200/?dessert"/></div>
+      <div class="swiper-slide card"><img src="https://source.unsplash.com/200x200/?pastry"/></div>
+      <div class="swiper-slide card"><img src="https://source.unsplash.com/200x200/?cupcake"/></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <h2 data-aos="fade-up">Reviews</h2>
+  <div class="menu">
+    <div class="card" data-aos="zoom-in">★★★★★ Best cakes ever</div>
+    <div class="card" data-aos="zoom-in">★★★★ Loved it</div>
+  </div>
+</section>
+
+<!-- BRANCHES -->
+<section id="branches">
+  <h2 data-aos="fade-up">Branches</h2>
+  <p>Karachi - DHA</p>
+  <p>Lahore - Gulberg</p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2 data-aos="fade-up">Contact</h2>
+  <form data-aos="fade-up">
+    <input type="text" placeholder="Name" required>
+    <input type="email" placeholder="Email" required>
+    <textarea placeholder="Message"></textarea>
+    <button>Send</button>
+  </form>
+</section>
+
+<footer>
+  © 2026 Cravings Bakers
+</footer>
+
+<!-- JS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+
+<script>
+  AOS.init();
+
+  new Swiper('.swiper', {
+    slidesPerView: 'auto',
+    spaceBetween: 20,
+    loop: true
+  });
+</script>
+
+</body>
+</html>
