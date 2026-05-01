@@ -34,13 +34,23 @@
       border-radius:20px;
       transition:0.4s;
       transform-style:preserve-3d;
+      min-height: 320px;
+      display:flex;
+      flex-direction:column;
+      justify-content:space-between;
+
     }
 
     .card:hover{
       transform:rotateY(10deg) rotateX(10deg) scale(1.05);
     }
 
-    img{width:100%;border-radius:15px;}
+    img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+  border-radius:15px;
+}
 
     .swiper{width:100%;padding:40px 0;}
     .swiper-slide{width:250px;}
@@ -52,7 +62,26 @@
     button{
       background:#ff0080;color:white;padding:12px 25px;border:none;border-radius:10px;cursor:pointer;
     }
+.review-box{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+  margin-top:20px;
+}
 
+.review-card{
+  background:rgba(255,255,255,0.1);
+  padding:20px;
+  border-radius:20px;
+  text-align:left;
+}
+
+.stars{
+  color:gold;
+  font-size:18px;
+  margin-bottom:10px;
+}
+    
     footer{text-align:center;padding:20px;background:rgba(0,0,0,0.3);}    
   </style>
 </head>
@@ -80,14 +109,44 @@
   <h2 data-aos="fade-up">Our Menu</h2>
   <div class="menu">
     <div class="card" data-aos="flip-left">
-      <img src="https://source.unsplash.com/300x200/?cake"/>
+      <img src="https://i.pinimg.com/736x/7b/0b/ef/7b0befa7f297112dd668f2ccf53e0be7.jpg"/>
       <h3>KitKat Cake</h3>
-      <p>Rs 2100</p>
+      <p>Rs 2,199</p>
     </div>
     <div class="card" data-aos="flip-left">
-      <img src="https://source.unsplash.com/300x200/?chocolate-cake"/>
+      <img src="https://i.pinimg.com/736x/0f/2d/8a/0f2d8ad57834892d7a6ee20416410320.jpg"/>
       <h3>Ferrero Cake</h3>
-      <p>Rs 2400</p>
+      <p>Rs 3,200</p>
+    </div>
+        <div class="card" data-aos="flip-left">
+      <img src="https://i.pinimg.com/736x/ca/97/bf/ca97bf148244dd241e3e1dcfcdbb66a9.jpg"/>
+      <h3>Coffee Cake</h3>
+      <p>Rs 1999</p>
+    </div>
+        <div class="card" data-aos="flip-left">
+      <img src="https://i.pinimg.com/1200x/ee/bd/dc/eebddca93dc4c56bfb53f25888b6ab88.jpg"/>
+      <h3>Blueberry cheesecake</h3>
+      <p>Rs 3,500</p>
+    </div>
+       <div class="card" data-aos="flip-left">
+      <img src="https://i.pinimg.com/1200x/cc/dc/59/ccdc593977266ae81524a87a07916086.jpg"/>
+      <h3>Red Velvet</h3>
+      <p>Rs 2599</p>
+    </div>
+       <div class="card" data-aos="flip-left">
+      <img src="https://i.pinimg.com/236x/db/6c/5b/db6c5b913a8c15c44c3305022ae21b70.jpg"/>
+      <h3>Lotus Butter Cake</h3>
+      <p>Rs 3,000</p>
+    </div>
+       <div class="card" data-aos="flip-left">
+      <img src="https://i.pinimg.com/736x/9f/7f/8f/9f7f8f814654b3f2ddbb5274bfb83f56.jpg"/>
+      <h3>Matilda Cake</h3>
+      <p>Rs 3,800</p>
+    </div>
+       <div class="card" data-aos="flip-left">
+      <img src="https://i.pinimg.com/736x/1f/9a/92/1f9a920543f6524d4cc1020792cf264a.jpg"/>
+      <h3>Dreamy Lava Cake</h3>
+      <p>Rs 3,200</p>
     </div>
   </div>
 </section>
@@ -98,27 +157,61 @@
 
   <div class="swiper">
     <div class="swiper-wrapper">
-      <div class="swiper-slide card"><img src="https://source.unsplash.com/200x200/?dessert"/></div>
-      <div class="swiper-slide card"><img src="https://source.unsplash.com/200x200/?pastry"/></div>
-      <div class="swiper-slide card"><img src="https://source.unsplash.com/200x200/?cupcake"/></div>
+    <div class="swiper-slide card"><img src="https://i.pinimg.com/736x/1a/d8/0a/1ad80a513efd6707d7502be33827e4e2.jpg"/></div>
+      <div class="swiper-slide card"><img src="https://i.pinimg.com/1200x/d9/43/78/d94378f12419e060aa24ef0fdd8ecde1.jpg"/></div>
+    <div class="swiper-slide card"><img src="https://i.pinimg.com/736x/40/bb/d3/40bbd301942ccff018b84e4b16affa65.jpg"/></div>
+    <div class="swiper-slide card"><img src="https://i.pinimg.com/736x/d8/19/c9/d819c922bca2f292583d677fa2c48bbc.jpg"/></div>
+    <div class="swiper-slide card"><img src="https://i.pinimg.com/736x/3c/07/03/3c07035d3ca2eba8f713318c0c519067.jpg"/></div>
+    <div class="swiper-slide card"><img src="https://i.pinimg.com/736x/4c/09/19/4c0919fc733981b0bdc947b366e22352.jpg"/></div>
     </div>
   </div>
 </section>
 
+
 <!-- REVIEWS -->
 <section id="reviews">
-  <h2 data-aos="fade-up">Reviews</h2>
-  <div class="menu">
-    <div class="card" data-aos="zoom-in">★★★★★ Best cakes ever</div>
-    <div class="card" data-aos="zoom-in">★★★★ Loved it</div>
+  <h2 data-aos="fade-up">Customer Reviews</h2>
+
+  <div class="review-box">
+
+    <div class="review-card" data-aos="zoom-in">
+      <p class="stars">★★★★★</p>
+      <p>Best cakes ever 😍</p>
+      <small>- Ayesha</small>
+    </div>
+
+    <div class="review-card" data-aos="zoom-in">
+      <p class="stars">★★★★☆</p>
+      <p>Really loved the taste!</p>
+      <small>- Ali</small>
+    </div>
+
+    <div class="review-card" data-aos="zoom-in">
+      <p class="stars">★★★★☆</p>
+      <p>Really loved the taste!</p>
+      <small>- Hania</small>
+    </div>
+    <div class="review-card" data-aos="zoom-in">
+      <p class="stars">★★★★☆</p>
+      <p>Really loved the taste!</p>
+      <small>- Ahmad</small>
+    </div>
+    <div class="review-card" data-aos="zoom-in">
+      <p class="stars">★★★★☆</p>
+      <p>Really loved the taste!</p>
+      <small>- Fizza</small>
+    </div>
+
   </div>
 </section>
 
 <!-- BRANCHES -->
 <section id="branches">
   <h2 data-aos="fade-up">Branches</h2>
-  <p>Karachi - DHA</p>
-  <p>Lahore - Gulberg</p>
+  <p>Multan - Gulgasht Block C</p>
+  <p>Multan - Cantt Located near Nusrat Road</p>
+  <p>Rahim Yar Khan - Main Town Hall Road</p>
+  <p>Sadiqabad - Allama Iqbal Road</p>
 </section>
 
 <!-- CONTACT -->
